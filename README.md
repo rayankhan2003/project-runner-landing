@@ -1,3 +1,9 @@
-https://rayankhan-dev.vercel.app/blog/prevent-duplicate-orders-checkout
+# Project Runner
 
-I built a checkout simulation where the order succeeds but the confirmation disappears. Readers can retry the request and then deliberately buy the same item again. It gives testers a quick way to check both duplicate prevention and the opposite bug, blocking a legitimate second purchase.
+A responsive product website for a construction platform. It explains how site teams request materials, coordinate deliveries and follow work across locations.
+
+[Live site](https://project-runner-landing-seven.vercel.app) · [Design and engineering decisions](https://rayankhan-dev.vercel.app/projects/project-runner)
+
+Built with React, TypeScript and Vite.
+
+## Development
